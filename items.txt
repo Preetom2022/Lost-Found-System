@@ -1,0 +1,5 @@
+watch|blue|Lost|true
+phone |black|Lost|true
+pen|red pen|Lost|true
+pen|black|Lost|true
+pen|blue|Lost|true
